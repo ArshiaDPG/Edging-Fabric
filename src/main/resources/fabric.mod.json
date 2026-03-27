@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "edging",
+  "version": "${version}",
+  "name": "No-Releasing-Tropical-Fish",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "Apache-2.0",
+  "icon": "assets/edging/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "org.digitalpear.edging.client.EdgingDataGenerator"
+    ],
+    "client": [
+      "org.digitalpear.edging.client.EdgingClient"
+    ],
+    "main": [
+      "org.digitalpear.edging.Edging"
+    ],
+    "modmenu": [
+      "org.digitalpear.edging.EdgingModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "edging.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
